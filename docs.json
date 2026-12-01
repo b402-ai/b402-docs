@@ -42,6 +42,78 @@
     {
       "source": "/",
       "destination": "/introduction"
+    },
+    {
+      "source": "/concepts/agent-identity",
+      "destination": "/evm/concepts/agent-identity"
+    },
+    {
+      "source": "/concepts/client-server",
+      "destination": "/evm/concepts/client-server"
+    },
+    {
+      "source": "/concepts/facilitator",
+      "destination": "/evm/concepts/facilitator"
+    },
+    {
+      "source": "/concepts/fees",
+      "destination": "/evm/concepts/fees"
+    },
+    {
+      "source": "/concepts/network-token-support",
+      "destination": "/evm/concepts/network-token-support"
+    },
+    {
+      "source": "/concepts/privacy-incognito",
+      "destination": "/evm/concepts/privacy-incognito"
+    },
+    {
+      "source": "/concepts/relayer",
+      "destination": "/evm/concepts/relayer"
+    },
+    {
+      "source": "/concepts/wallet",
+      "destination": "/evm/concepts/wallet"
+    },
+    {
+      "source": "/guides/privacy-incognito-deep-dive",
+      "destination": "/evm/guides/privacy-incognito-deep-dive"
+    },
+    {
+      "source": "/guides/smart-wallet-deep-dive",
+      "destination": "/evm/guides/smart-wallet-deep-dive"
+    },
+    {
+      "source": "/get-started/quickstart",
+      "destination": "/evm/quickstart"
+    },
+    {
+      "source": "/resources/contract-addresses",
+      "destination": "/evm/reference/contract-addresses"
+    },
+    {
+      "source": "/resources/faq",
+      "destination": "/evm/reference/faq"
+    },
+    {
+      "source": "/resources/glossary",
+      "destination": "/evm/reference/glossary"
+    },
+    {
+      "source": "/sdks/agent-skill",
+      "destination": "/evm/sdks/agent-skill"
+    },
+    {
+      "source": "/sdks/b402-sdk",
+      "destination": "/evm/sdks/b402-sdk"
+    },
+    {
+      "source": "/sdks/eip712-signature-guide",
+      "destination": "/evm/sdks/eip712-signature-guide"
+    },
+    {
+      "source": "/b402-services/b402-facilitator",
+      "destination": "/developers/facilitator/overview"
     }
   ],
   "navigation": {
